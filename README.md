@@ -70,11 +70,11 @@ fun_fact: "I turn coffee into code! ☕➡️💻"
 <table>
   <tr>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="60" height="60" />
+      <img src="https://skillicons.dev/icons?i=react" width="60" height="60" alt="React" />
       <br><strong>React</strong>
     </td>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="60" height="60" />
+      <img src="https://skillicons.dev/icons?i=js" width="60" height="60" alt="JavaScript" />
       <br><strong>JavaScript</strong>
     </td>
     <td align="center" width="150">
@@ -92,11 +92,11 @@ fun_fact: "I turn coffee into code! ☕➡️💻"
   </tr>
   <tr>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="60" height="60" />
+      <img src="https://skillicons.dev/icons?i=java" width="60" height="60" alt="Java" />
       <br><strong>Java</strong>
     </td>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="60" height="60" />
+      <img src="https://skillicons.dev/icons?i=py" width="60" height="60" alt="Python" />
       <br><strong>Python</strong>
     </td>
     <td align="center" width="150">
